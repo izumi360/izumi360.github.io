@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>小小的家 - 动画作品2</title>
+    <style type="text/css">
+        /* 样式与 donghua.htm 一致，保持页面统一性 */
+        body {
+            font-size: 14px;
+            color: #000000;
+            background-color: #cccccc;
+            margin: 0;
+            padding: 0;
+        }
+        .nav {
+            font-size: 22px;
+            background-color: #FF0000;
+            color: #FFFFFF;
+            height: 30px;
+            line-height: 30px;
+        }
+        .col1 {
+            background-color: #0067C3;
+            height: 600px;
+            text-align: center;
+            vertical-align: top;
+            padding-top: 30px;
+        }
+        .content {
+            text-align: center;
+            vertical-align: middle;
+        }
+        .swf-text {
+            font-size: 24px;
+            color: #333333;
+            margin-top: 10px;
+        }
+        a {
+            text-decoration: none;
+            color: #FFFFFF;
+			margin: 0 10px;
+        }
+        a:hover {
+            color: #00FF00;
+        }
+        .footer {
+            background-color: #000000;
+            color: #FFFFFF;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+  <table class="main-table" width="760" border="0" cellspacing="0" cellpadding="0" align="center" bgcolor="#FFFFFF" height="100">
+        <tr>
+            <!-- 单元格宽度固定140px，图片自适应 -->
+            <td width="60" height="60">
+                <img src="../images/logo.jpg" alt="logo" width="154" height="192">
+            </td>
+            <td width="620" height="60">
+                <img src="../images/ciallo.jpg" alt="ciallo" width="600" height="192">
+            </td>
+        </tr>
+        <tr>
+            <td colspan="2" class="nav">
+                <!-- 首页：从web/目录回到根目录 → ../index.htm -->
+                <a href="../index.htm">首页</a> 
+                <!-- 同目录下的文件 → 直接写文件名 -->
+                <a href="jianjie.htm">个人简介</a> 
+                <a href="donghua.htm">动画作品</a> 
+                <a href="xiangce.htm">我的相册</a> 
+                <a href="xuexi.htm">学习心得</a> 
+                <a href="mailto:ggg@163.com">写信给我</a>
+            </td>
+        </tr>
+        <tr>
+            <!-- 左侧按钮区域（与 donghua.htm 一致） -->
+            <td class="col1">
+                <!-- 上级目录（根目录）的flash文件夹 → ../flash/ -->
+                <object id="btn1" data="../flash/button1.swf" type="application/x-shockwave-flash" width="131" height="57"></object>
+                <script type="text/javascript">
+                    // 优化事件绑定方式，同目录跳转直接写文件名
+                    document.getElementById('btn1').onmousedown = function() {
+                        window.location.href = 'donghua.htm';
+                    };
+                </script>
+                <br><br>
+                <object id="btn2" data="../flash/button1.swf" type="application/x-shockwave-flash" width="131" height="57"></object>
+                <script type="text/javascript">
+                    document.getElementById('btn2').onmousedown = function() {
+                        window.location.href = 'donghua2.htm';
+                    };
+                </script>
+                <br><br>
+                <object id="btn3" data="../flash/button1.swf" type="application/x-shockwave-flash" width="131" height="57"></object>
+                <script type="text/javascript">
+                    document.getElementById('btn3').onmousedown = function() {
+                        window.location.href = 'donghua3.htm';
+                    };
+                </script>
+            </td>
+            <!-- 右侧气球动画区域 -->
+            <td class="content">
+                <table width="80%" border="0" cellspacing="0" cellpadding="0" align="center" valign="middle" height="600">
+                    <tr>
+                        <td height="400">
+                            <!-- 上级目录（根目录）的flash文件夹 → ../flash/ -->
+                            <object data="../flash/qiqiu.swf" type="application/x-shockwave-flash" width="100%" height="100%"></object>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="swf-text">气球</td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+    </table>
+    <div class="footer">
+        <script type="text/javascript">
+            document.write(new Date().toLocaleDateString());
+        </script>
+        Copyright © 2008 小小版权所有
+    </div>
+</body>
+</html>

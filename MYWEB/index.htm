@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>小小的家</title>
+    <style type="text/css">
+        body {
+            font-size: 14px;
+            color: #000000;
+            background-color: #cccccc;
+            margin: 0;
+            padding: 0;
+        }
+        .nav {
+            font-size: 22px;
+            background-color: #FF0000;
+            color: #FFFFFF;
+            height: 30px;
+            line-height: 30px;
+            padding: 0 10px; /* 增加左右内边距，避免链接贴边 */
+        }
+        .col1 {
+            background-color: #0067C3;
+            height: 600px;
+        }
+        .nested-cell1 {
+            height: 400px;
+            font-family: "楷体";
+            font-size: 60px;
+            color: #0000FF;
+            text-align: center;
+            line-height: 1.5;
+        }
+        .nested-cell2 {
+            height: 50px;
+            color: #FFCCCC;
+            text-align: center;
+            font-size: 25px;
+        }
+        .footer {
+            background-color: #000000;
+            color: #FFFFFF;
+            text-align: center;
+            padding: 10px 0; /* 增加内边距，让页脚更协调 */
+        }
+        a {
+            text-decoration: none;
+            color: #FFFFFF; /* 导航链接默认白色，与其他页面统一 */
+            margin: 0 10px; /* 链接左右间隔10px，与其他页面保持一致 */
+        }
+        a:hover {
+            color: #00FF00; /* 鼠标悬停变绿色，统一全站交互样式 */
+        }
+        /* 首页链接特殊处理（当前页） */
+        .current-page {
+            color: #FFFFFF; /* 首页文字保持白色，与其他链接视觉一致 */
+        }
+    </style>
+</head>
+<body>
+    <table class="main-table" width="760" border="0" cellspacing="0" cellpadding="0" align="center" bgcolor="#FFFFFF" height="100">
+        <tr>
+            <!-- 单元格宽度固定140px，图片自适应 -->
+            <td width="60" height="60">
+                <img src="images/logo.jpg" alt="logo" width="154" height="192">
+            </td>
+            <td width="620" height="60">
+                <img src="images/ciallo.jpg" alt="ciallo" width="600" height="192">
+            </td>
+        </tr>
+        <tr>
+            <td colspan="2" class="nav">
+                <!-- 统一链接间隔，用CSS控制而非手动空格 -->
+                <span class="current-page">首页</span>
+                <a href="web/jianjie.htm">个人简介</a>
+                <a href="web/donghua.htm">动画作品</a>
+                <a href="web/xiangce.htm">我的相册</a>
+                <a href="web/xuexi.htm">学习心得</a>
+                <a href="mailto:ggg@163.com">写信给我</a>
+            </td>
+        </tr>
+        <tr>
+            <td class="col1"></td>
+            <td>
+                <table width="80%" border="0" cellspacing="0" cellpadding="0" align="center" valign="middle">
+                    <tr>
+                        <td class="nested-cell1">
+                            有朋自远方来<br>不亦乐乎！
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="nested-cell2">
+                            欢迎参观
+                        </td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+        <tr>
+            <td colspan="2" class="footer">
+                <script type="text/javascript">
+                    document.write(new Date().toLocaleDateString());
+                </script>
+                Copyright © 2008 小小版权所有
+            </td>
+        </tr>
+    </table>
+</body>
+</html>

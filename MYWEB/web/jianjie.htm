@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>小小的家 - 个人简介</title>
+    <style type="text/css">
+        body {
+            font-size: 14px;
+            color: #000000;
+            background-color: #cccccc;
+            margin: 0;
+            padding: 0;
+            /* 禁止页面整体缩放，保持1:1显示 */
+            zoom: 1;
+            -moz-transform: scale(1);
+            -moz-transform-origin: 0 0;
+        }
+        .nav {
+            font-size: 22px;
+            background-color: #FF0000;
+            color: #FFFFFF;
+            height: 30px;
+            line-height: 30px;
+            /* 限制导航栏文本不换行，避免高度变化 */
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+        .col1 {
+            background-color: #0067C3;
+            height: 600px;
+            color: #FFFFFF; 
+            font-size: 30px;
+            text-align: center; 
+            vertical-align: top; 
+            line-height: 2; 
+            /* 限制左侧列宽度，避免被内容撑大 */
+            width: 140px !important;
+            min-width: 140px;
+            max-width: 140px;
+        }
+        .content {
+            padding: 20px; 
+            /* 限制内容区宽度，避免超出页面 */
+            max-width: 580px;
+            /* 内容溢出时滚动，不撑大页面 */
+            overflow-y: auto;
+            /* 固定内容区高度，和左侧列对齐 */
+            height: 560px;
+        }
+        .title {
+            font-size: 30px;
+            color: #0000FF; 
+            margin: 15px 0;
+            /* 标题不换行，避免宽度溢出 */
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+        .intro-text {
+            font-size: 24px;
+            text-align: left; 
+            line-height: 1.8; 
+            /* 文本换行，避免横向溢出 */
+            word-wrap: break-word;
+            /* 限制文本最大宽度，不超出内容区 */
+            max-width: 100%;
+        }
+        a {
+            text-decoration: none;
+            color: #FFFFFF; 
+			margin: 0 10px;
+        }
+        a:hover {
+            color: #00FF00; 
+        }
+        a:link, a:visited, a:active {
+            text-decoration: none;
+        }
+        .footer {
+            background-color: #000000;
+            color: #FFFFFF;
+            text-align: center;
+            /* 固定页脚宽度，和主容器一致 */
+            width: 760px;
+            margin: 0 auto;
+        }
+        /* 关键：所有图片自适应容器，不超出父元素宽度 */
+        img {
+            max-width: 100%;
+            height: auto;
+            object-fit: contain;
+        }
+        /* 主容器固定宽度，确保和首页一致 */
+        .main-table {
+            width: 760px !important;
+            max-width: 760px;
+            min-width: 760px;
+        }
+    </style>
+</head>
+<body>
+    <!-- 添加main-table类，固定主容器宽度 -->
+    <table class="main-table" width="760" border="0" cellspacing="0" cellpadding="0" align="center" bgcolor="#FFFFFF" height="100">
+        <tr>
+            <!-- 单元格宽度固定140px，图片自适应 -->
+            <td width="60" height="60">
+                <img src="../images/logo.jpg" alt="logo" width="307" height="400">
+            </td>
+            <td width="620" height="60">
+                <img src="../images/ciallo.jpg" alt="ciallo" width="600" height="192">
+            </td>
+        </tr>
+        <tr>
+            <td colspan="2" class="nav">
+                <a href="../index.htm">首页</a> 
+                <a href="jianjie.htm">个人简介</a> 
+                <a href="donghua.htm">动画作品</a> 
+                <a href="xiangce.htm">我的相册</a> 
+                <a href="xuexi.htm">学习心得</a> 
+                <a href="mailto:ggg@163.com">写信给我</a>
+            </td>
+        </tr>
+        <tr>
+            <td class="col1">
+                <!-- 左侧链接换行显示，避免超出宽度 -->
+                <a href="#1">个人概况</a><br>
+                <a href="#2">联系方式</a><br>
+                <a href="#3">个人能力</a><br>
+                <a href="#4">教育背景</a>
+            </td>
+            <td class="content">
+                <a name="1"></a>
+                <div class="title">个人概况</div>
+                <div class="intro-text">
+                    姓名：严臻<br>
+                    性别：男<br>
+                    年龄：18岁<br>
+                    籍贯：湖北省孝感市汉川市<br>
+                </div>
+
+                <a name="2"></a>
+                <div class="title">联系方式</div>
+                <div class="intro-text">
+                    电话：15897676388<br>
+                    邮箱：2403581940@qq.com<br>
+                </div>
+
+                <a name="3"></a>
+                <div class="title">个人能力</div>
+                <div class="intro-text">
+                    1. 专业技能：熟练使用ai<br>
+                    2. 办公技能：会熟练的使用ai<br>
+                    3. 语言能力：会说话<br>
+                </div>
+
+                <a name="4"></a>
+                <div class="title">教育背景</div>
+                <div class="intro-text">
+                    2022.09 - 2025.06：汉川一中<br>
+                    2025.09 - 至今：华中科技大学<br>
+                    主修专业：计算机科学与技术<br>
+                </div>
+            </td>
+        </tr>
+    </table>
+    <div class="footer">
+        <script type="text/javascript">
+            document.write(new Date().toLocaleDateString());
+        </script>
+        Copyright © 2008 小小版权所有
+    </div>
+</body>
+</html>
