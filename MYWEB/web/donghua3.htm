@@ -75,23 +75,24 @@
         <tr>
             <!-- 左侧按钮区域（与 donghua.htm 一致） -->
             <td class="col1">
-                <!-- 修正button1.swf的资源路径，指向根目录的flash文件夹 -->
-                <object id="btn1" data="../flash/button1.swf" type="application/x-shockwave-flash" width="131" height="57"></object>
+                <img id="btn1" src="../flash/button.gif" alt="按钮1" height="100" style="cursor: pointer;">
                 <script type="text/javascript">
-                    // 优化事件绑定方式，替换setAttribute，保持跳转路径正确
+                    // 绑定鼠标按下事件，实现网页跳转
                     document.getElementById('btn1').onmousedown = function() {
                         window.location.href = 'donghua.htm';
                     };
                 </script>
-                <br><br>
-                <object id="btn2" data="../flash/button1.swf" type="application/x-shockwave-flash" width="131" height="57"></object>
+                <br><br> <!-- 按钮间距 -->
+                <!-- ============== 更改位置2：第二个GIF按钮 + 新增ID属性 ============== -->
+                <img id="btn2" src="../flash/button.gif" alt="按钮2" height="100" style="cursor: pointer;">
                 <script type="text/javascript">
                     document.getElementById('btn2').onmousedown = function() {
                         window.location.href = 'donghua2.htm';
                     };
                 </script>
                 <br><br>
-                <object id="btn3" data="../flash/button1.swf" type="application/x-shockwave-flash" width="131" height="57"></object>
+                <!-- ============== 更改位置3：第三个GIF按钮 + 新增ID属性 ============== -->
+                <img id="btn3" src="../flash/button.gif" alt="按钮3" height="100" style="cursor: pointer;">
                 <script type="text/javascript">
                     document.getElementById('btn3').onmousedown = function() {
                         window.location.href = 'donghua3.htm';
@@ -104,7 +105,7 @@
                     <tr>
                         <td height="400">
                             <!-- 修正guangxian.swf的资源路径，指向根目录的flash文件夹 -->
-                            <object data="../flash/guangxian.swf" type="application/x-shockwave-flash" width="100%" height="100%"></object>
+                           <img src="../flash/guangxian.gif" alt="ciallo" height="500">
                         </td>
                     </tr>
                     <tr>
